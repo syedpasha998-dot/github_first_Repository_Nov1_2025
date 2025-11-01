@@ -1,4 +1,4 @@
-Name,Age,Occupation
-Alice,30,Engineer
-Bob,25,Designer
-Charlie,35,Manager
+Facility ID,Customer Name,Facility Amount
+1,John Doe,1000
+2,Jane Smith,1500
+3,Bob Johnson,2000
