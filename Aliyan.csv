@@ -4,3 +4,12 @@ CustomerID,FirstName,LastName,Email,Phone,Address,City,State,ZipCode
 3,Bob,Johnson,bob.johnson@example.com,555-8765,789 Pine St,Springfield,IL,62703
 4,Alice,Williams,alice.williams@example.com,555-4321,321 Maple St,Springfield,IL,62704
 5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
+5,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,627055,Charlie,Brown,charlie.brown@example.com,555-1357,654 Cedar St,Springfield,IL,62705
